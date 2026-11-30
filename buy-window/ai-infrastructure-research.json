@@ -2241,6 +2241,41 @@
       "verification": "Read the full official a16z announcement. The mechanism and investor conviction are verified as published views; technical performance and commercial traction are not independently verified.",
       "freshness": "new-after-prior-expert-cutoff",
       "itemId": "a16z-embo-20261123"
+    },
+    {
+      "id": "expert-20261129-semianalysis-trainium3-inferencex",
+      "channel": "semianalysis",
+      "sourceId": "semianalysis",
+      "sourceLane": "semianalysis",
+      "title": "Trainium3 challenges GB300 cost on selected inference workloads",
+      "sourceTitle": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+      "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+      "speaker": "Kimbo Chen, Bryan Shan, Wenyao Gao, Cam Quilici, Alec Ibarra, Daniel Nishball, Tony Sung and Dylan Patel",
+      "role": "SemiAnalysis researchers",
+      "publishedDate": "2026-11-27",
+      "observedAt": "2026-11-29T14:33:36Z",
+      "contentAccess": "article",
+      "independenceGroup": "semianalysis-trainium3-inferencex-20261127",
+      "summary": "SemiAnalysis reports first-principles microbenchmarks and AgentX tests where Trainium3 can match or beat NVIDIA GB300 modeled token economics at selected interactivity targets.",
+      "claim": "At 135 tok/s/user on its AgentX workload, SemiAnalysis reports 73.5% modeled margin for Trainium3 with vLLM versus 53% for GB300 with SGLang, while Trainium3 has 17% of GB300 FP4 compute and 61% of its HBM bandwidth.",
+      "interpretation": "Purpose-built ML architecture and improved software can make AWS captive silicon competitive for selected workloads; this strengthens Amazon’s option value without establishing broad adoption, AWS returns or sustained NVIDIA share loss.",
+      "beneficiaryTickers": [
+        "AMZN"
+      ],
+      "counterTickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "countercase": "Selected workloads, interpolation and proprietary TCO assumptions may not generalize; customer breadth, utilization, reliability, retention and audited economics are absent.",
+      "nextTest": "Seek independent reproduction, named external customers, multi-generation retention, utilization, realized pricing, AWS margin and NVIDIA share evidence.",
+      "evidenceType": "independent-technical-testing",
+      "status": "evidence",
+      "location": "Official November 27 article and public InferenceX comparison.",
+      "incentives": "SemiAnalysis sells differentiated infrastructure research; workload and cost-model choices remain editorial judgments.",
+      "verification": "ChatGPT read the official article and benchmark surface and preserved configuration limits. AWS software availability corroborates availability, not comparative economics.",
+      "freshness": "new-after-prior-semianalysis-cutoff",
+      "itemId": "semianalysis-trainium3-inferencex-20261127",
+      "primarySourceUrl": "https://newsletter.semianalysis.com/p/trainium3-inferencex"
     }
   ],
   "evidence": [
@@ -4928,6 +4963,32 @@
       "counterTickers": [],
       "sourceObservationId": "expert-20261125-a16z-embo-world-model-robot-learning",
       "corroborationNote": "This evidence row and linked observation are the same a16z investment announcement and are not independent corroboration."
+    },
+    {
+      "id": "20261129-semianalysis-trainium3-inferencex",
+      "title": "Trainium3 inference tests challenge GB300 cost on selected workloads",
+      "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
+      "kind": "independent-technical-testing",
+      "independenceGroup": "semianalysis-trainium3-inferencex-20261127",
+      "publishedDate": "2026-11-27",
+      "observedAt": "2026-11-29T14:33:36Z",
+      "contentAccess": "article",
+      "status": "evidence",
+      "summary": "SemiAnalysis reports first-principles microbenchmarks and AgentX tests where Trainium3 can match or beat NVIDIA GB300 modeled token economics at selected interactivity targets.",
+      "claim": "At 135 tok/s/user on its AgentX workload, SemiAnalysis reports 73.5% modeled margin for Trainium3 with vLLM versus 53% for GB300 with SGLang, while Trainium3 has 17% of GB300 FP4 compute and 61% of its HBM bandwidth.",
+      "interpretation": "Purpose-built ML architecture and improved software can make AWS captive silicon competitive for selected workloads; this strengthens Amazon’s option value without establishing broad adoption, AWS returns or sustained NVIDIA share loss.",
+      "verification": "ChatGPT read the official article and benchmark surface and preserved configuration limits. AWS software availability corroborates availability, not comparative economics.",
+      "countercase": "Selected workloads, interpolation and proprietary TCO assumptions may not generalize; customer breadth, utilization, reliability, retention and audited economics are absent.",
+      "nextTest": "Seek independent reproduction, named external customers, multi-generation retention, utilization, realized pricing, AWS margin and NVIDIA share evidence.",
+      "beneficiaryTickers": [
+        "AMZN"
+      ],
+      "counterTickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "sourceObservationId": "expert-20261129-semianalysis-trainium3-inferencex",
+      "corroborationNote": "This evidence row, observation, ledger thesis and benchmark are one source origin."
     }
   ],
   "rankings": [
@@ -54620,7 +54681,7 @@
     }
   ],
   "coverage": {
-    "asOf": "2026-11-25T14:30:00Z",
+    "asOf": "2026-11-29T14:33:36Z",
     "kind": "daily-source-cycles",
     "completedChannels": [
       "semianalysis",
@@ -54629,15 +54690,17 @@
       "gpu-mode",
       "latent-space",
       "dwarkesh",
-      "a16z"
+      "a16z",
+      "exponential-view"
     ],
     "partialChannels": [],
     "unavailableChannels": [],
     "limitations": [
-      "Direct email was not independently available for SemiAnalysis; bounded official public surfaces were checked.",
-      "The Unconventional AI performance claim is founder-reported and lacks independent end-to-end measurement.",
-      "The a16z Embo article establishes investor conviction and mechanism framing, not technical performance or commercial traction."
+      "Trainium3 comparative economics are based on SemiAnalysis-selected workloads, interpolation and proprietary TCO assumptions; independent replication, customer breadth and audited AWS economics remain unavailable.",
+      "No new qualifying post-cutoff item was found in the bounded builder, a16z or Exponential View checks.",
+      "Q.ANT/IONOS remains owned by Future Leaders and Innovation Atlas and was not duplicated in Infrastructure.",
+      "The Sunday weekly thesis review remains pending because the immutable canonical Review Snapshots table could not be read safely; no review judgment was guessed."
     ]
   },
-  "updatedAt": "2026-11-25T14:53:11Z"
+  "updatedAt": "2026-11-30T02:37:30Z"
 }
