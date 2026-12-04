@@ -2313,6 +2313,41 @@
       "verification": "ChatGPT read Amazon's original article and official Q3 results surface. Bloomberg-derived reports supplied the lead, but the admitted claim is grounded in Amazon's own disclosure and is not independent customer corroboration.",
       "freshness": "new-peer-discovered-primary-evidence",
       "itemId": "amazon-q3-2026-trainium-external"
+    },
+    {
+      "id": "expert-20261204-semianalysis-annapurna-merchant-silicon",
+      "channel": "semianalysis",
+      "sourceId": "semianalysis",
+      "sourceLane": "semianalysis",
+      "title": "SemiAnalysis frames Annapurna as an emerging merchant-silicon supplier",
+      "sourceTitle": "The Everything Store Now Sells Annapurna Silicon",
+      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "speaker": "Myron Xie, Afzal Ahmad, Wega Chu, Julien Martin-Prin, Kimbo Chen, Clara Ee and Dylan Patel",
+      "role": "SemiAnalysis researchers",
+      "publishedDate": "2026-12-04",
+      "observedAt": "2026-12-04T14:30:00Z",
+      "contentAccess": "article",
+      "independenceGroup": "semianalysis-amazon-annapurna-reinvent-20261204",
+      "summary": "SemiAnalysis argues Amazon is turning Annapurna from an AWS-only captive-silicon program into a merchant chip supplier, adding an addressable-market option while preserving unproven customer, channel and return economics.",
+      "claim": "SemiAnalysis reports that Amazon intends to sell Trainium externally in 2027 and that Annapurna now operates outside AWS with a distinct P&L. Amazon's own disclosures independently confirm a late-2027 outside-AWS intent, Trainium3SR limited preview and a second-half-2027 Trainium4 target; they do not confirm merchant demand or margins.",
+      "interpretation": "Our inference: external availability can widen Amazon's silicon addressable market and pressure merchant accelerator economics, but the opportunity remains an option rather than demonstrated earnings power.",
+      "beneficiaryTickers": [
+        "AMZN"
+      ],
+      "counterTickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "countercase": "The source's merchant opportunity and margin framing is analyst judgment. No named external buyer, contract, price, channel plan, shipped merchant system, utilization, reliability, gross margin or return on invested capital is disclosed; NVIDIA and AMD retain mature merchant channels and ecosystems.",
+      "nextTest": "Track a named external Trainium customer and contract, merchant system specifications and support model, shipments, realized pricing, customer retention, gross margin and return on capital after the stated late-2027 launch.",
+      "evidenceType": "technical-and-business-analysis",
+      "status": "evidence",
+      "location": "Official December 4 SemiAnalysis article; public introduction and Amazon merchant-silicon framing. Consequential timing and product claims checked against Amazon's October 30 and December 1 disclosures.",
+      "incentives": "SemiAnalysis sells differentiated semiconductor research and benefits from novel system and market analysis; its merchant economics remain analytical judgment.",
+      "verification": "ChatGPT read the accessible original SemiAnalysis article and checked external-sale timing, Trainium3SR status and Trainium4 timing against Amazon's own public disclosures. Paywalled details were not promoted as independently verified facts.",
+      "freshness": "new-after-2026-12-03-semianalysis-cutoff",
+      "itemId": "semianalysis-annapurna-merchant-silicon-20261204",
+      "primarySourceUrl": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna"
     }
   ],
   "evidence": [
@@ -5049,6 +5084,32 @@
       "counterTickers": [],
       "sourceObservationId": "expert-20261130-amazon-trainium-external-systems",
       "corroborationNote": "This evidence row and linked observation are the same Amazon issuer disclosure; Bloomberg-derived reports supplied the lead but are not independent corroboration."
+    },
+    {
+      "id": "20261204-semianalysis-annapurna-merchant-silicon",
+      "title": "Amazon's merchant-silicon option widens beyond AWS rentals",
+      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+      "kind": "technical-and-business-analysis",
+      "independenceGroup": "semianalysis-amazon-annapurna-reinvent-20261204",
+      "publishedDate": "2026-12-04",
+      "observedAt": "2026-12-04T14:30:00Z",
+      "contentAccess": "article",
+      "status": "evidence",
+      "summary": "SemiAnalysis argues Amazon is turning Annapurna from an AWS-only captive-silicon program into a merchant chip supplier, adding an addressable-market option while preserving unproven customer, channel and return economics.",
+      "claim": "SemiAnalysis reports that Amazon intends to sell Trainium externally in 2027 and that Annapurna now operates outside AWS with a distinct P&L. Amazon's own disclosures independently confirm a late-2027 outside-AWS intent, Trainium3SR limited preview and a second-half-2027 Trainium4 target; they do not confirm merchant demand or margins.",
+      "interpretation": "Our inference: external availability can widen Amazon's silicon addressable market and pressure merchant accelerator economics, but the opportunity remains an option rather than demonstrated earnings power.",
+      "verification": "ChatGPT read the accessible original SemiAnalysis article and checked external-sale timing, Trainium3SR status and Trainium4 timing against Amazon's own public disclosures. Paywalled details were not promoted as independently verified facts.",
+      "countercase": "The source's merchant opportunity and margin framing is analyst judgment. No named external buyer, contract, price, channel plan, shipped merchant system, utilization, reliability, gross margin or return on invested capital is disclosed; NVIDIA and AMD retain mature merchant channels and ecosystems.",
+      "nextTest": "Track a named external Trainium customer and contract, merchant system specifications and support model, shipments, realized pricing, customer retention, gross margin and return on capital after the stated late-2027 launch.",
+      "beneficiaryTickers": [
+        "AMZN"
+      ],
+      "counterTickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "sourceObservationId": "expert-20261204-semianalysis-annapurna-merchant-silicon",
+      "corroborationNote": "This evidence row and linked observation represent the same SemiAnalysis origin. Amazon's issuer disclosures verify product timing and stated intent, not SemiAnalysis's merchant-economics thesis."
     }
   ],
   "rankings": [
@@ -58966,7 +59027,7 @@
     }
   ],
   "coverage": {
-    "asOf": "2026-11-30T14:46:32Z",
+    "asOf": "2026-12-04T14:45:00Z",
     "kind": "daily-source-cycles",
     "completedChannels": [
       "semianalysis",
@@ -58981,11 +59042,12 @@
     "partialChannels": [],
     "unavailableChannels": [],
     "limitations": [
-      "No newer qualifying SemiAnalysis item appeared after the November 27 Trainium3 article already preserved in the prior cycle.",
-      "No new qualifying post-cutoff builder or a16z item appeared on the bounded official surfaces.",
-      "Amazon's original disclosure confirms a late-2027 intent to offer Trainium outside AWS and customer encouragement, but not external contracts, shipped systems, pricing, supply, margins or returns.",
-      "The November 29 weekly full-universe review is complete with no score, rank, core-eligibility, thesis or valuation-assumption change."
+      "SemiAnalysis's December 4 Annapurna analysis was read from the original article; product and outside-AWS timing were checked against Amazon's public disclosures. Paywalled details were not promoted as independently verified facts.",
+      "The completed December 3 OCP coolant webinar page exposed no public recording, slides or measured operating results; its event description was not admitted as technical evidence.",
+      "No new qualifying post-cutoff Information Bottleneck, GPU MODE, Latent Space, Dwarkesh or a16z item appeared on the bounded registered surfaces.",
+      "Micron and Tesla peer findings remain in their owning Muse/Atlas intake and were not used as unregistered Infrastructure coverage identities.",
+      "No score, rank, valuation assumption or allocation conclusion changed."
     ]
   },
-  "updatedAt": "2026-11-30T14:46:32Z"
+  "updatedAt": "2026-12-04T14:45:00Z"
 }
