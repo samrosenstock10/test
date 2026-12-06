@@ -10462,7 +10462,7 @@
           "id": "expert-20261018-semianalysis-asml-hybrid-bonder",
           "sourceId": "semianalysis",
           "evidenceId": "20261018-semianalysis-asml-hybrid-bonder",
-          "kind": "source-thesis-countercase",
+          "kind": "source-thesis",
           "publishedDate": "2026-10-15",
           "url": "https://newsletter.semianalysis.com/p/asml-is-building-a-hybrid-bonding"
         }
