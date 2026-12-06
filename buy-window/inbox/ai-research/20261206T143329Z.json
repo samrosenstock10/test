@@ -63409,9 +63409,7 @@
     "reconciliationWindowDays": 30,
     "completedChannels": [
       "a16z",
-      "exponential-view",
-      "project-tracker-d3",
-      "peer-dedupe"
+      "exponential-view"
     ],
     "partialChannels": [],
     "unavailableChannels": [],
