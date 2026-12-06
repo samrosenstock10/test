@@ -1534,35 +1534,33 @@
     },
     {
       "id": "expert-20261021-deepseek-deepinfer",
-      "channel": "DeepSeek",
-      "sourceId": "deepseek",
+      "channel": "latent-space",
+      "sourceId": "latent-space",
       "sourceLane": "engineering",
-      "title": "DeepInfer exposes production-derived large-scale inference architecture while withholding cache and load-balancing services",
-      "sourceTitle": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "title": "DeepSeek releases a production-derived inference core while withholding the distributed service layer",
+      "sourceTitle": "DeepInfer: High-Throughput Inference Engine for DeepSeek-V4.1-Flash",
       "url": "https://github.com/deepseek-ai/DeepInfer",
-      "speaker": "DeepSeek-AI",
-      "role": "model lab and production inference operator",
+      "speaker": "DeepSeek AI",
+      "role": "AI model and inference systems developer",
       "publishedDate": "2026-10-20",
       "observedAt": "2026-10-21T13:34:56Z",
       "contentAccess": "article",
-      "independenceGroup": "deepseek-deepinfer-release-20261020",
-      "summary": "DeepSeek open-sourced the offline inference core behind DeepSeek-V4.1-Flash, including optimized kernels, expert and context parallelism, asynchronous scheduling, speculative decoding, bounded SWA replay, deterministic sampling and structured outputs across NVIDIA SM100 and Huawei Ascend 950.",
-      "claim": "DeepSeek says its full production service uses disaggregated vision/prefill/decode stages, a roughly 100 PiB SSD-backed 3FS KV-cache layer, wide expert parallelism and dynamic verification; the release omits the production KV-cache system, prefill/decode disaggregation service and replica load balancing. The technical Q&A reports 155 trillion tokens per day and about 80% of a perfectly balanced offline benchmark, all operator-reported.",
-      "interpretation": "Our inference: production inference advantage is increasingly a system-software and storage-orchestration problem, not only accelerator silicon. Open code lowers replication costs, but the omitted cache and balancing services preserve an operational moat and make the headline production economics non-reproducible from the repository alone.",
-      "beneficiaryTickers": [
-        "NVDA"
-      ],
+      "independenceGroup": "deepseek",
+      "summary": "DeepSeek open-sourced the offline inference core used for DeepSeek-V4.1-Flash, including specialized kernels, expert/context parallelism, asynchronous scheduling, speculative decoding, sliding-window attention replay, deterministic sampling and structured outputs for NVIDIA SM100 and Huawei Ascend 950.",
+      "claim": "The repository and maintainer Q&A describe an offline-only, single-model inference engine derived from DeepSeek's production architecture. DeepSeek says its production service handles about 155 trillion tokens per day and uses roughly 100 PiB of SSD-backed KV cache with disaggregated verification, prefill and decode, but the open release omits the production KV-cache service, disaggregation, load balancing and other online-service components.",
+      "interpretation": "Our inference: inference advantage is shifting toward tightly co-designed serving systems that combine kernels, parallelism, scheduling, speculative decoding and memory hierarchy across accelerator vendors. The release exposes useful mechanism evidence but not the full production moat or an independently measured cost advantage.",
+      "beneficiaryTickers": [],
       "counterTickers": [],
-      "countercase": "The release supports only DeepSeek-V4.1-Flash and two accelerator targets, its public package is offline inference rather than a complete service, and its scale, revenue and throughput claims are not independently audited. Portability does not establish equal performance across NVIDIA and Ascend or durable value capture by any public supplier.",
-      "nextTest": "Reproduce matched end-to-end performance and reliability on NVIDIA and Ascend, including cache hit rate, load balancing, disaggregated serving and total cost; track third-party production adoption beyond DeepSeek's own service.",
-      "evidenceType": "open-source-production-derived-engineering",
+      "countercase": "The throughput and fleet-scale figures are company-reported; the open repository supports only DeepSeek-V4.1-Flash and omits the distributed production services that may contain much of the operational advantage. No independent matched benchmark, reliability study, adoption evidence or public-equity beneficiary is established.",
+      "nextTest": "Reproduce throughput, latency, determinism and memory behavior on supported NVIDIA and Ascend systems; compare matched SGLang and vLLM configurations; then track multi-model support, external deployments and whether the omitted service layer becomes reproducible.",
+      "evidenceType": "open-source-inference-systems-evidence",
       "status": "evidence",
-      "location": "Official DeepSeek GitHub repository and English inference-deployment Q&A; initial repository commit 2026-10-20T04:09:42Z, with the release newly surfaced in the post-cutoff Latent Space engineering index.",
-      "incentives": "DeepSeek benefits from ecosystem adoption of its models and software while retaining infrastructure-specific components; NVIDIA and Huawei benefit from platform support.",
-      "verification": "Read the official repository README, commit history and deployment Q&A. Code availability verifies the exposed feature set and explicit omissions; production token volume, revenue, utilization and performance remain company-reported and were not independently reproduced.",
-      "freshness": "newly-surfaced-post-cutoff",
+      "location": "Official DeepSeek repository README and maintainer Q&A; initial repository commit dated October 20, 2026.",
+      "incentives": "DeepSeek benefits from model and ecosystem adoption; the production-scale claims are self-reported.",
+      "verification": "Inspected the official repository, source tree, initial commit and maintainer Q&A. Code verifies the disclosed offline mechanisms and explicit omissions, not the production-scale metrics or comparative economics.",
+      "freshness": "new-after-prior-cutoff",
       "itemId": "deepseek-deepinfer-20261020",
-      "primarySourceUrl": "https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md"
+      "primarySourceUrl": "https://github.com/deepseek-ai/DeepInfer"
     },
     {
       "id": "expert-20261022-semianalysis-huawei-deepseek-symbiosis",
@@ -1597,32 +1595,26 @@
     },
     {
       "id": "expert-20261022-a16z-hardware-physical-interface",
-      "channel": "a16z",
       "sourceId": "a16z",
       "sourceLane": "expert",
-      "title": "a16z argues physical-world feedback, manufacturing and testing will bottleneck superhuman hardware design",
-      "sourceTitle": "Superhuman Hardware Design Is The Easy Part",
+      "itemId": "superhuman-hardware-design-is-the-easy-part",
+      "title": "Superhuman Hardware Design Is The Easy Part",
       "url": "https://a16z.com/superhuman-hardware-design-is-the-easy-part/",
       "speaker": "Christian Keil",
-      "role": "a16z partner, American Dynamism",
+      "role": "author",
       "publishedDate": "2026-10-20",
       "observedAt": "2026-10-23T00:56:14Z",
       "contentAccess": "article",
-      "independenceGroup": "a16z-hardware-physical-interface-20261020",
-      "summary": "Christian Keil forecasts that frontier models may become superhuman at hardware design before they master manufacturing, testing and iteration because translating bits into atoms and measuring the physical world remains slow, sparse, variable and expensive.",
-      "claim": "Keil expects design capability to advance quickly, shifting the binding constraints toward design-for-manufacturing, supply chains, simulation, inspection, test, process knowledge and autonomous experimental loops. He argues demand should move left toward raw materials, components, manufacturing capacity and telemetry/test software.",
-      "interpretation": "Our inference: falling design costs could increase rather than reduce demand for physical tooling, simulation, metrology, test, component supply and automated labs. The article identifies a broad value-capture map but does not establish which public supplier earns durable returns.",
+      "independenceGroup": "a16z-christian-keil",
+      "summary": "A forecast that AI may rapidly improve digital hardware design while manufacturing, design-for-manufacture, procurement, physical test, process knowledge and iteration remain real-world bottlenecks.",
+      "claim": "If models become superhuman at digital hardware design, scarce value and cycle time shift toward physical execution: manufacturing, tooling, components, metrology, test and autonomous labs.",
+      "interpretation": "Useful mechanism-level forecast for where infrastructure constraints may migrate, but it does not identify a public-company winner or verify adoption and revenue.",
       "beneficiaryTickers": [],
-      "counterTickers": [],
-      "countercase": "The forecast is qualitative, cites portfolio companies and selected examples, and provides no adoption curve, workload benchmark, customer budget, revenue bridge or comparison of public-company economics. Faster design could also commoditize parts, intensify competition or be absorbed by vertically integrated manufacturers.",
-      "nextTest": "Track independent hardware teams using AI-generated designs through repeat build-test cycles, measured reductions in iteration time and scrap, and attributable revenue or utilization growth for simulation, metrology, test, manufacturing and component suppliers.",
-      "evidenceType": "investor-forecast",
+      "countercase": "AI-assisted design may diffuse without materially shifting supplier economics; simulation, standardization and incumbent integration could reduce rather than deepen physical bottlenecks.",
+      "nextTest": "Named production programs show AI-designed hardware reaching fabrication faster while disclosing which manufacturing, metrology, test or lab providers capture repeat revenue.",
+      "evidenceType": "expert-forecast",
       "status": "lead",
-      "location": "Official a16z article published October 20, 2026.",
-      "incentives": "The author invests in American Dynamism and cites a16z portfolio companies; the thesis may support the firm's investment themes and is not independent commercial validation.",
-      "verification": "Read the complete official a16z article. Its attributed forecast and examples are verified as stated; the timing of superhuman design, value-capture implications and portfolio-company advantages are not independently demonstrated.",
-      "freshness": "gap-recovery-after-prior-index-miss",
-      "itemId": "a16z-superhuman-hardware-design-20261020"
+      "verification": "Full official article reviewed. The author and publisher have investment incentives; no independent adoption or commercial evidence was supplied."
     },
     {
       "id": "expert-20261023-nvidia-capacity-reservations",
@@ -1748,11 +1740,9 @@
     },
     {
       "id": "expert-20261026-ocp-thermal-boundaries",
-      "channel": "ocp",
       "sourceId": "ocp",
       "sourceLane": "engineering",
       "title": "OCP frames cooling commissioning as a new AI-infrastructure bottleneck",
-      "sourceTitle": "Thermal Boundaries in AI Infrastructure",
       "url": "https://www.opencompute.org/wp-content/uploads/2026/10/Thermal-Boundaries-in-AI-Infrastructure.pdf",
       "speaker": "Rolf Brink, Mohan J. Kumar, Steve Mills and Kelley Mullick",
       "role": "OCP whitepaper authors from Promersion, Oracle, Meta and Avayla",
@@ -1772,7 +1762,6 @@
       "location": "Abstract, adoption-law framework, Sections 9–12 and Appendices B–C of the October 12, 2026 OCP whitepaper.",
       "incentives": "OCP promotes open, interoperable infrastructure standards; the authors and reviewers include participants in cloud, data-center and cooling ecosystems. The paper is designed to shape shared engineering practice.",
       "verification": "Read the official OCP published-version metadata, abstract, cost/toolbox conclusions, commissioning sections and methodological appendix passages. Verified the attribution and framework; did not treat modeled costs, reliability brackets or author assessments as independently measured fleet data.",
-      "freshness": "undercovered-family-backfill-published-20261012",
       "itemId": "ocp-thermal-boundaries-ai-infrastructure-20261012",
       "primarySourceUrl": "https://www.opencompute.org/wp-content/uploads/2026/10/Thermal-Boundaries-in-AI-Infrastructure.pdf"
     },
@@ -2111,7 +2100,7 @@
     },
     {
       "id": "expert-20261120-latent-space-bfl-robotics-single-shot",
-      "channel": "engineering",
+      "channel": "latent-space",
       "sourceId": "latent-space",
       "title": "Black Forest Labs forecasts single-shot robot learning and first manufacturing deployments in 2027",
       "sourceTitle": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
@@ -2134,7 +2123,9 @@
       "incentives": "The speakers build and commercialize the models being discussed.",
       "verification": "The official episode page and linked full transcript were read directly. Numerical and deployment claims remain attributed, not independently measured.",
       "freshness": "newly-discovered-in-current-seven-day-window",
-      "itemId": "latent-space-bfl-20261116"
+      "itemId": "latent-space-bfl-20261116",
+      "sourceLane": "engineering",
+      "counterTickers": []
     },
     {
       "id": "expert-20261123-cisco-scale-across-coherent",
@@ -2166,7 +2157,8 @@
       "incentives": "Cisco sells the Silicon One systems, Acacia coherent optics and line systems described and benefits from framing scale-across as a major demand category.",
       "verification": "ChatGPT rechecked the official Cisco investor-relations event and prepared-remarks surfaces after Muse verified the figures against Cisco materials. The Grok report, Muse memo, observation and evidence row all represent the same Cisco-originated disclosure and are not independent corroboration.",
       "freshness": "new-peer-discovered-primary-evidence",
-      "itemId": "cisco-q1fy27-scale-across-20261112"
+      "itemId": "cisco-q1fy27-scale-across-20261112",
+      "counterTickers": []
     },
     {
       "id": "expert-20261124-ocp-meta-icecube-102t",
@@ -4694,24 +4686,20 @@
     },
     {
       "id": "20261022-a16z-hardware-physical-interface",
-      "title": "a16z argues physical-world feedback, manufacturing and testing will bottleneck superhuman hardware design",
+      "title": "AI hardware-design gains may move bottlenecks to physical execution",
       "url": "https://a16z.com/superhuman-hardware-design-is-the-easy-part/",
-      "kind": "investor-forecast",
-      "independenceGroup": "a16z-hardware-physical-interface-20261020",
+      "kind": "expert-forecast",
+      "independenceGroup": "a16z-christian-keil",
       "publishedDate": "2026-10-20",
       "observedAt": "2026-10-23T00:56:14Z",
       "contentAccess": "article",
       "status": "lead",
-      "summary": "Christian Keil forecasts that frontier models may become superhuman at hardware design before they master manufacturing, testing and iteration because translating bits into atoms and measuring the physical world remains slow, sparse, variable and expensive.",
-      "claim": "Keil expects design capability to advance quickly, shifting the binding constraints toward design-for-manufacturing, supply chains, simulation, inspection, test, process knowledge and autonomous experimental loops. He argues demand should move left toward raw materials, components, manufacturing capacity and telemetry/test software.",
-      "interpretation": "Our inference: falling design costs could increase rather than reduce demand for physical tooling, simulation, metrology, test, component supply and automated labs. The article identifies a broad value-capture map but does not establish which public supplier earns durable returns.",
-      "verification": "Read the complete official a16z article. Its attributed forecast and examples are verified as stated; the timing of superhuman design, value-capture implications and portfolio-company advantages are not independently demonstrated.",
-      "countercase": "The forecast is qualitative, cites portfolio companies and selected examples, and provides no adoption curve, workload benchmark, customer budget, revenue bridge or comparison of public-company economics. Faster design could also commoditize parts, intensify competition or be absorbed by vertically integrated manufacturers.",
-      "nextTest": "Track independent hardware teams using AI-generated designs through repeat build-test cycles, measured reductions in iteration time and scrap, and attributable revenue or utilization growth for simulation, metrology, test, manufacturing and component suppliers.",
+      "summary": "Investor-authored forecast that manufacturing, DFM, procurement, metrology, test and physical iteration remain harder constraints even if digital hardware design becomes superhuman.",
+      "claim": "Physical-world execution layers may gain relative importance as design intelligence improves.",
+      "interpretation": "Lead only; no public-company beneficiary, customer adoption, revenue or economics verified.",
       "beneficiaryTickers": [],
-      "counterTickers": [],
-      "sourceObservationId": "expert-20261022-a16z-hardware-physical-interface",
-      "corroborationNote": "This evidence row and linked observation represent the same a16z-originated thesis and are not independent corroboration."
+      "countercase": "Forecast may overstate the speed of model progress and understate automation or vertical integration in manufacturing.",
+      "nextTest": "Dated customer or manufacturing evidence connects faster AI-assisted design cycles to repeat demand and economics for a specific public supplier."
     },
     {
       "id": "20261023-nvidia-capacity-reservations",
@@ -5072,7 +5060,8 @@
         "NOK"
       ],
       "sourceObservationId": "expert-20261123-cisco-scale-across-coherent",
-      "corroborationNote": "This row, the linked observation, Grok report and Muse memo are representations of the same Cisco-originated disclosure and count as one evidence origin."
+      "corroborationNote": "This row, the linked observation, Grok report and Muse memo are representations of the same Cisco-originated disclosure and count as one evidence origin.",
+      "counterTickers": []
     },
     {
       "id": "20261124-ocp-meta-icecube-102t",
@@ -5170,15 +5159,24 @@
       "id": "20261130-amazon-trainium-external-systems",
       "title": "Amazon Q3 2026 custom-silicon demand and external Trainium plan",
       "url": "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings",
-      "publishedAt": "2026-10-30",
-      "accessedAt": "2026-11-30",
       "independenceGroup": "amazon-q3-2026-custom-silicon",
       "summary": "Amazon says customers are encouraging it to offer Trainium outside AWS and that it intends to do so in late 2027. It reports custom-silicon customer savings above $2 billion in Q3 and more than 20x year-over-year revenue commitments for Graviton and Trainium. These are issuer claims, not external contract or shipment proof.",
       "kind": "issuer-strategy-and-demand-disclosure",
       "publishedDate": "2026-10-30",
       "observedAt": "2026-11-30T14:41:21Z",
       "contentAccess": "article",
-      "status": "evidence"
+      "status": "evidence",
+      "claim": "The external-availability timing, customer encouragement, savings and commitment growth are Amazon management disclosures. They do not establish a signed external contract, a shipped non-AWS system, unit economics, supply sufficiency or independent customer validation.",
+      "interpretation": "Our inference: offering Trainium outside AWS could widen Amazon's accelerator addressable market and test whether its silicon and software economics travel beyond the AWS service boundary. This strengthens the business-model option but does not justify a conviction score, rank or allocation change.",
+      "verification": "ChatGPT read Amazon's original article and official Q3 results surface. Bloomberg-derived reports supplied the lead, but the admitted claim is grounded in Amazon's own disclosure and is not independent customer corroboration.",
+      "countercase": "No external customer, system form factor, pricing, support model, shipment volume, margin or return-on-capital evidence is disclosed; outside-AWS sales could dilute cloud differentiation or create support and channel costs.",
+      "nextTest": "Look for a named external Trainium customer or contract, system specification, shipment evidence and disclosed revenue, margin or return economics; check the December 1 AWS re:Invent CEO keynote without assuming an announcement.",
+      "beneficiaryTickers": [
+        "AMZN"
+      ],
+      "counterTickers": [],
+      "sourceObservationId": "expert-20261130-amazon-trainium-external-systems",
+      "corroborationNote": "This evidence row and linked observation are the same Amazon issuer disclosure; Bloomberg-derived reports supplied the lead but are not independent corroboration."
     },
     {
       "id": "20261204-semianalysis-annapurna-merchant-silicon",
@@ -25852,6 +25850,11 @@
           "notes": "Published median constituent trailing P/E, used as an explicitly labeled QQQ proxy. The provider describes 99 tracked members and 92.2% of index weight with valid trailing P/E; exact current QQQ constituent coverage and calculation were not independently reconciled. This is not the index aggregate P/E, fund harmonic P/E, or historical median."
         }
       },
+      "thesisSnapshotStorage": {
+        "tab": "Review Snapshots",
+        "version": 1,
+        "count": 18
+      },
       "unchangedReasons": [
         "NVDA remains 90: the Rubin preview is not yet a reproducible matched benchmark, while larger ecosystem backstops strengthen platform reach and the financing bear case at the same time.",
         "MRVL remains 75 and rank 11: Lazovsky's inference/networking view is technically informed but company-side; named customer qualification, share capture and owner economics remain unresolved.",
@@ -30056,12 +30059,15 @@
           "notes": "Published median constituent trailing P/E, used as an explicitly labeled QQQ proxy. The provider describes 99 tracked members and 92.2% of index weight with valid trailing P/E; exact current QQQ constituent coverage and calculation were not independently reconciled. This is not the index aggregate P/E, fund harmonic P/E, or historical median."
         }
       },
+      "thesisSnapshotStorage": {
+        "reviewId": "review-20261018-weekly",
+        "rows": 18,
+        "table": "Review Snapshots"
+      },
       "unchangedReasons": [
-        "NVDA remains 90: the Rubin preview is not yet a reproducible matched benchmark, while larger ecosystem backstops strengthen platform reach and the financing bear case at the same time.",
-        "MRVL remains 75 and rank 11: Lazovsky's inference/networking view is technically informed but company-side; named customer qualification, share capture and owner economics remain unresolved.",
-        "Power and flexibility evidence strengthens the bottleneck map but does not yet distinguish durable public-company profit capture among VRT, GEV, CAT, CMI and BE.",
-        "The HBM hybrid-bonding update changes a process-timing expectation, not the scored memory-company theses.",
-        "No decision-relevant evaluation required a valuation refresh; all price, earnings and proxy dates remain unchanged."
+        "No newly verified evidence crossed the five-point score threshold or changed the ordinal ranking.",
+        "The ASML hybrid-bonding option and current power/interconnect evidence expand existing thesis tests without proving commercial qualification, shipment economics or durable value capture.",
+        "Valuation inputs were not refreshed because no decision-relevant allocation analysis was triggered; prior verification dates are preserved."
       ],
       "thesisSnapshots": [
         {
@@ -34259,6 +34265,11 @@
           "universe": "Provider's tracked Nasdaq-100 members",
           "notes": "Published median constituent trailing P/E, used as an explicitly labeled QQQ proxy. The provider describes 99 tracked members and 92.2% of index weight with valid trailing P/E; exact current QQQ constituent coverage and calculation were not independently reconciled. This is not the index aggregate P/E, fund harmonic P/E, or historical median."
         }
+      },
+      "thesisSnapshotStorage": {
+        "reviewId": "review-20261025-weekly",
+        "rows": 18,
+        "table": "Review Snapshots"
       },
       "unchangedReasons": [
         "OCP's October 12 thermal whitepaper improves the cross-vendor commissioning map but is an engineering framework with modeled ranges, not fleet-wide customer economics or a differentiated public-company profit-capture result.",
@@ -42414,8 +42425,6 @@
         }
       ],
       "nextReviewOn": "2026-11-15",
-      "valuationChanged": false,
-      "valuationNote": "No decision-relevant current-price evaluation was triggered; prior actual verification dates remain authoritative.",
       "valuationSnapshot": {
         "basis": "ttm",
         "asOf": "2026-09-25",
@@ -42670,6 +42679,13 @@
           "notes": "Published median constituent trailing P/E, used as an explicitly labeled QQQ proxy. The provider describes 99 tracked members and 92.2% of index weight with valid trailing P/E; exact current QQQ constituent coverage and calculation were not independently reconciled. This is not the index aggregate P/E, fund harmonic P/E, or historical median."
         }
       },
+      "unchangedReasons": [
+        "SpaceX's reported capacity build and CoreWeave's contracted Niagara Falls terms strengthen the capacity-growth and powered-site mechanisms, but commissioned load, utilization, financing and per-share economics remain unproven.",
+        "Google Ironwood/native-stack evidence reinforces credible multi-architecture inference competition without establishing a company-specific score change for NVIDIA, Broadcom, Alphabet or AMD.",
+        "Marvell-Lumentum consolidation, Coherent demand and buyer-funded packaging expansion strengthen the optics and advanced-packaging cluster while leaving integration, yield, customer attribution and durable value capture unresolved.",
+        "TSMC's denial of the reported 3D-DRAM plan removes the basis for treating that single-source item as company action; no ranked thesis change follows.",
+        "No decision-relevant evaluation required a valuation refresh; all price, earnings and proxy dates remain unchanged."
+      ],
       "thesisSnapshots": [
         {
           "rank": 1,
@@ -45266,8 +45282,7 @@
             "dive-20260921-spcx-aa-customer",
             "anthropic-hardware",
             "dive-20260921-spcx-musk13g",
-            "dive-20260921-spcx-cursor",
-            "20261104-semianalysis-spacex-13gw"
+            "dive-20260921-spcx-cursor"
           ],
           "challengingEvidenceIds": [
             "dive-20260921-spcx-q2-release",
@@ -45355,18 +45370,7 @@
             },
             "limitations": "No full normalized financial model, consensus comparison or position-sizing review completed.",
             "assumptionInterpretation": "Scores assess the business thesis. Valuation arithmetic cannot raise conviction; source repetition and new share prices do not count as new thesis evidence."
-          },
-          "sourceRefs": [
-            {
-              "id": "expert-20261104-semianalysis-spacex-13gw",
-              "sourceId": "semianalysis",
-              "kind": "source-thesis",
-              "sourceCompany": "SpaceX / SPCX",
-              "publishedDate": "2026-11-03",
-              "url": "https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will",
-              "evidenceId": "20261104-semianalysis-spacex-13gw"
-            }
-          ]
+          }
         },
         {
           "rank": 14,
@@ -54964,11 +54968,11 @@
     {
       "id": "review-20261129-weekly",
       "date": "2026-11-29",
-      "observedAt": "2026-11-30T02:45:31.115Z",
+      "observedAt": "2026-11-30T02:46:24Z",
       "status": "completed-no-change",
       "reviewType": "weekly",
       "logicalWeek": "2026-11-29",
-      "summary": "Completed the scheduled full-universe Sunday review across all 18 scored companies. SemiAnalysis's Trainium3 and InferenceX analysis strengthened the unscored Amazon custom-silicon thesis, but did not supply independently verified customer economics or durable value-capture evidence sufficient to change a scored company's five-point thesis score, ordinal rank, core eligibility, thesis, or valuation assumptions. Actual valuation last-verified dates were preserved.",
+      "summary": "Completed the scheduled full-universe review across all 18 scored companies after the source cycle. Trainium3 strengthened Amazon's unscored option value, while current project, power, cooling, packaging, optical and custom-silicon evidence did not justify a five-point score, ordinal-rank, core-eligibility, thesis or valuation-assumption change. Actual valuation last-verified dates were preserved.",
       "changes": [],
       "rankingSnapshot": [
         {
@@ -55064,7 +55068,7 @@
       ],
       "nextReviewOn": "2026-12-06",
       "valuationChanged": false,
-      "valuationNote": "No decision-relevant evaluation required a valuation refresh; all valuation source dates and assumptions were preserved.",
+      "valuationNote": "No decision-relevant current-price evaluation was triggered; prior actual verification dates remain authoritative.",
       "valuationSnapshot": {
         "basis": "ttm",
         "asOf": "2026-09-25",
@@ -55320,9 +55324,9 @@
         }
       },
       "unchangedReasons": [
-        "Trainium3 and InferenceX add technical evidence for AWS's custom-silicon cadence and inference-efficiency roadmap, but Amazon remains an unscored universe company and the analysis does not independently establish customer economics or durable public-company value capture.",
-        "No new qualifying post-cutoff a16z or Exponential View thesis appeared; the bounded D3 project evidence and peer checks were unchanged or remained owned by their separate lanes.",
-        "No decision-relevant evaluation required a valuation refresh; all price, earnings, proxy, score, rank, core-eligibility and valuation-assumption records remain unchanged."
+        "Trainium3's selected-workload economics and Amazon's external-availability plan strengthen an option but do not establish broad independent adoption, durable margins or returns.",
+        "No new evidence crossed the five-point score or ordinal-rank change threshold for any scored company.",
+        "No decision-relevant evaluation required a valuation refresh; all price, earnings and proxy dates remain unchanged."
       ],
       "thesisSnapshots": [
         {
@@ -55475,7 +55479,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Illustrative sensitivity anchored to the rounded, reported trailing P/E. Annual EPS growth and terminal P/E remain judgment assumptions, not a normalized current-price expected-return forecast. Accounting normalization is still unresolved."
         },
         {
@@ -55627,7 +55631,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Illustrative sensitivity anchored to the rounded, reported trailing P/E. Annual EPS growth and terminal P/E remain judgment assumptions, not a normalized current-price expected-return forecast. Accounting normalization is still unresolved."
         },
         {
@@ -55809,7 +55813,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Illustrative sensitivity anchored to the rounded, reported trailing P/E. Annual EPS growth and terminal P/E remain judgment assumptions, not a normalized current-price expected-return forecast. Accounting normalization is still unresolved."
         },
         {
@@ -55987,7 +55991,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Illustrative sensitivity anchored to the rounded, reported trailing P/E. Annual EPS growth and terminal P/E remain judgment assumptions, not a normalized current-price expected-return forecast. Accounting normalization is still unresolved."
         },
         {
@@ -56136,7 +56140,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. The17.56x headline is not evidence of cheap recurring earnings. Q2 gains alone added$6.26/share; Q1 and earlier periods also contain investment gains. A consistent normalized TTM bridge was not rebuilt.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -56353,7 +56357,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Trailing earnings include discrete tax effects as well as legal/severance costs. EPS is not distributable cash: current capex and SBC materially affect owner economics. No complete normalized per-share earnings or FCF forecast was built.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -56566,7 +56570,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. About 63x trailing earnings requires substantial future growth. Current-price attractiveness remains unscored. Cash advances boosted H1 cash flow; extrapolating that cash margin would overstate recurring economics.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -56813,7 +56817,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Reported trailing GAAP multiple; not forward adjusted EPS. Current growth is fast, but margin expansion cannot compound indefinitely. High business score is not a current-price recommendation.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -57055,7 +57059,7 @@
             }
           ],
           "coreEligible": true,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. DO NOT treat26.92x as a normalized operating multiple. TTM includes large nonrecurring gains; Q2 release identifies~4bn Prolec remeasurement and330m Proficy gain inH1. A full trailing normalized tax-adjusted bridge is not completed.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -57314,7 +57318,7 @@
             }
           ],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Provider displays TTM EPS rounded to cents; do not recompute the stated ratio from rounded EPS or replace with forward/adjusted EPS. GAAP earnings include acquisition-amortization and investment effects, so ratio comparability is imperfect.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -57538,7 +57542,7 @@
             }
           ],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Trailing income contains a major divestiture gain; current earnings also contain acquired-intangible amortization and contingent-consideration effects. Reconcile both directions before normalized valuation. Dividing rounded EPS need not reproduce provider P/E exactly.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -57774,7 +57778,7 @@
             }
           ],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Company Q2 net margin118% demonstrates reported net profit cannot be extrapolated as operating economics. Did not verify precise non-operating-gain decomposition in primary filing; do not assert a specific gain amount.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -57944,7 +57948,7 @@
           "returnAssumptions": [],
           "returnScenarios": [],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. WSN has no P/E data and the company reports losses. No EPS-growth return model. A current fully diluted share count, acquisition-adjusted sum-of-parts and consolidated funding model are needed; do not use pre-IPO weighted-average shares as today's denominator.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -58167,7 +58171,7 @@
             }
           ],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Reported trailing earnings require normalization before a current-price investment conclusion.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -58400,7 +58404,7 @@
             }
           ],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Price divided by reported trailing EPS (not forward). Source identifies TTM EPS; quarter reported GAAP EPS cross-checked. Multiple is not normalized cycle earnings.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -58704,7 +58708,7 @@
             }
           ],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Reported trailing earnings require normalization before a current-price investment conclusion.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -58943,7 +58947,7 @@
             }
           ],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. Reported trailing P/E on a newly positive and very small earnings base; not forward earnings. Large apparent EPS growth can be a base effect, and warranted/customer-consideration accounting complicates normalization.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
@@ -59103,7 +59107,7 @@
           "returnAssumptions": [],
           "returnScenarios": [],
           "coreEligible": false,
-          "lastThesisReviewOn": "2026-11-22",
+          "lastThesisReviewOn": "2026-11-29",
           "returnBasisNote": "Conditional ten-year reported-EPS endpoint sensitivity. Assumptions are stress cases, not forecasts, probabilities or downside bounds. Base is a central illustration. Does not imply smooth annual growth. Dividends, taxes, fees and currency moves are excluded; diluted EPS already includes share-count effects. WSN supplies no P/E. Finance service displays a negative multiple; intentionally not used as a valuation anchor. Needs contract/cohort cashflow, full debt/leases and fully diluted equity bridge, not EPS CAGR or EBITDA alone.",
           "underwriting": {
             "assessmentType": "Initial business-thesis score after historical and current review",
