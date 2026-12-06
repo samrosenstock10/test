@@ -10269,6 +10269,15 @@
           "kind": "issuer-evidence",
           "url": "https://cursor.com/blog/spacex-model-training",
           "evidenceId": "dive-20260921-spcx-cursor"
+        },
+        {
+          "id": "expert-20261104-semianalysis-spacex-13gw",
+          "sourceId": "semianalysis",
+          "kind": "source-thesis",
+          "sourceCompany": "SpaceX / SPCX",
+          "publishedDate": "2026-11-03",
+          "url": "https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will",
+          "evidenceId": "20261104-semianalysis-spacex-13gw"
         }
       ],
       "aliases": [],
@@ -10406,7 +10415,7 @@
       "stage": "unrated",
       "firstObservedAt": "2026-09-27T12:36:00Z",
       "priority": "normal",
-      "nextQuestion": "Can Intel turn named EMIB relationships and EMIB-T initial production into recurring external packaging volume, attractive margins and returns while independently proving competitive 18A yields and customer adoption?",
+      "nextQuestion": "Can Intel convert shipped 18A silicon into competitive yields, external foundry customers, sustained utilization and attractive owner economics versus TSMC N2/N3P?",
       "sourceRefs": [
         {
           "id": "expert-20260927-intel-panther-lake-18a",
@@ -10415,14 +10424,6 @@
           "kind": "inferred-readthrough",
           "publishedDate": "2026-09-26",
           "url": "https://newsletter.semianalysis.com/p/intel-panther-lake-teardown"
-        },
-        {
-          "id": "expert-20261206-semianalysis-intel-emib",
-          "sourceId": "semianalysis",
-          "evidenceId": "20261206-intel-emib-external-packaging",
-          "kind": "source-thesis",
-          "publishedDate": "2026-12-05",
-          "url": "https://x.com/SemiAnalysis_/status/2129304975578714442"
         }
       ],
       "aliases": [],
