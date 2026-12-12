@@ -2440,6 +2440,39 @@
       "freshness": "next-morning-peer-handoff",
       "itemId": "semianalysis-intel-emib-opportunity-20261205",
       "primarySourceUrl": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html"
+    },
+    {
+      "id": "expert-20261212-semianalysis-datacenter-labor",
+      "channel": "semianalysis",
+      "sourceId": "semianalysis",
+      "sourceLane": "semianalysis",
+      "title": "Datacenter construction bottleneck shifts from national headcount to regional mobilization and modularization",
+      "sourceTitle": "Is the US Running Out of People to Build Datacenters?",
+      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+      "speaker": "Nicolas Bontigui, Jeremie Eliahou Ontiveros and Dylan Patel",
+      "role": "SemiAnalysis infrastructure and industrials researchers",
+      "publishedDate": "2026-12-12",
+      "observedAt": "2026-12-12T14:35:19.183Z",
+      "contentAccess": "article",
+      "independenceGroup": "semianalysis-datacenter-labor-20261212",
+      "summary": "SemiAnalysis models enough US construction labor in aggregate but severe local electrician, travel-logistics and wage constraints during the 2027-29 datacenter build; modularization can move work into easier-to-staff factories.",
+      "claim": "The public article models about 22.4 thousand on-site craft hours per IT MW, roughly 510 thousand craft workers on site in December 2028, about 160 thousand electricians at the November 2028 peak, and a 160% wage premium relative to 2025 state medians if pay alone fills every seat. It estimates all-in-one modules remove about 63% of MEP field hours and that modularization scenarios swing peak labor need by about 109 thousand workers.",
+      "interpretation": "Our inference: regional labor logistics, electrical-contractor pricing power and factory modularization may gate datacenter delivery even when national labor supply is adequate. This strengthens the construction-services and modular-infrastructure mechanism but does not establish durable returns for any named public company.",
+      "beneficiaryTickers": [
+        "STRL",
+        "FIX",
+        "EME"
+      ],
+      "countercase": "The estimates depend on SemiAnalysis's proprietary site pipeline, labor-demand curves, worker-capability filters and travel-response assumptions. A slower buildout, faster apprenticeship growth, schedule slippage, productivity gains or lower project complexity could reduce the modeled premium and contractor pricing power.",
+      "nextTest": "Track 2027-28 actual project starts, electrician dispatch-board fill rates, travel and camp capacity, modular share, contractor backlogs and margins, and disclosed labor cost per delivered MW.",
+      "evidenceType": "specialist-model-thesis",
+      "status": "lead",
+      "location": "Official public SemiAnalysis article and attributed Industrials/Labor Model outputs.",
+      "incentives": "SemiAnalysis sells infrastructure research and Industrials Model access; differentiated forecasts support its subscription business. No security-position disclosure was verified.",
+      "verification": "ChatGPT read the public article and preserved its scenario outputs as attributed estimates. No independent audit of the site pipeline, labor model or contractor economics was located in the bounded cycle.",
+      "freshness": "new-public-article-after-2026-12-11-cutoff",
+      "itemId": "semianalysis-datacenter-labor-20261212",
+      "primarySourceUrl": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
     }
   ],
   "evidence": [
@@ -5267,6 +5300,30 @@
       ],
       "sourceObservationId": "expert-20261206-semianalysis-intel-emib",
       "corroborationNote": "SemiAnalysis, Grok and the secondary briefing reports are not counted as independent evidence when they trace to Intel's statements."
+    },
+    {
+      "id": "20261212-semianalysis-datacenter-labor",
+      "title": "SemiAnalysis models regional labor mobilization and modularization as the 2027-29 datacenter construction constraint",
+      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+      "kind": "specialist-model-evidence",
+      "independenceGroup": "semianalysis-datacenter-labor-20261212",
+      "publishedDate": "2026-12-12",
+      "observedAt": "2026-12-12T14:35:19.183Z",
+      "contentAccess": "article",
+      "status": "lead",
+      "summary": "SemiAnalysis models enough US construction labor in aggregate but severe local electrician, travel-logistics and wage constraints during the 2027-29 datacenter build; modularization can move work into easier-to-staff factories.",
+      "claim": "The public article models about 22.4 thousand on-site craft hours per IT MW, roughly 510 thousand craft workers on site in December 2028, about 160 thousand electricians at the November 2028 peak, and a 160% wage premium relative to 2025 state medians if pay alone fills every seat. It estimates all-in-one modules remove about 63% of MEP field hours and that modularization scenarios swing peak labor need by about 109 thousand workers.",
+      "interpretation": "Our inference: regional labor logistics, electrical-contractor pricing power and factory modularization may gate datacenter delivery even when national labor supply is adequate. This strengthens the construction-services and modular-infrastructure mechanism but does not establish durable returns for any named public company.",
+      "verification": "ChatGPT read the public article and preserved its scenario outputs as attributed estimates. No independent audit of the site pipeline, labor model or contractor economics was located in the bounded cycle.",
+      "countercase": "The estimates depend on SemiAnalysis's proprietary site pipeline, labor-demand curves, worker-capability filters and travel-response assumptions. A slower buildout, faster apprenticeship growth, schedule slippage, productivity gains or lower project complexity could reduce the modeled premium and contractor pricing power.",
+      "nextTest": "Track 2027-28 actual project starts, electrician dispatch-board fill rates, travel and camp capacity, modular share, contractor backlogs and margins, and disclosed labor cost per delivered MW.",
+      "beneficiaryTickers": [
+        "STRL",
+        "FIX",
+        "EME"
+      ],
+      "sourceObservationId": "expert-20261212-semianalysis-datacenter-labor",
+      "corroborationNote": "The contractor and wage examples inside the article are inputs to the same SemiAnalysis model and are not counted as independent corroboration."
     }
   ],
   "rankings": [
@@ -63402,60 +63459,34 @@
     }
   ],
   "coverage": {
-    "asOf": "2026-12-06T14:33:29Z",
-    "kind": "expert-investor-scan",
-    "logicalDate": "2026-12-06",
-    "incrementalAfter": "2026-12-05T14:37:26Z",
-    "reconciliationWindowDays": 30,
+    "asOf": "2026-12-12T14:35:19.183Z",
+    "kind": "semianalysis-source-scan",
+    "logicalDate": "2026-12-12",
+    "incrementalAfter": "2026-12-11T14:35:56.033Z",
     "completedChannels": [
-      "a16z",
-      "exponential-view"
+      "semianalysis"
     ],
     "partialChannels": [],
     "unavailableChannels": [],
     "limitations": [
-      "No new qualifying post-cutoff a16z AI-infrastructure or physical-AI thesis appeared on the bounded official surface.",
-      "The once-per-Sunday Exponential View check found no new accessible company-specific infrastructure-demand or economics thesis; paywalled substance was not inferred.",
-      "Project Bottlenecks and Claims retain exact blob identities 7860aa262e43aadbcaae188dba96a9f171596203 and 03c0fe749ad1c31b55d465a4051fbecc8d1faaf6 after the completed December 5 logical cycle; no D3 import was required.",
-      "The Intel EMIB evidence was retained in the owning SemiAnalysis and Atlas lanes. The original X post remained inaccessible, and Grok's 18m56s end-after-revision timing inconsistency was preserved rather than treated as scan-completion evidence.",
-      "The due Sunday full-universe review completed with no score, rank, core-eligibility, thesis or valuation-assumption change."
+      "SemiAnalysis published a new December 12 datacenter-labor model after the prior cutoff. The public article was read; its site, labor and wage estimates remain SemiAnalysis model outputs rather than independently audited operating data.",
+      "The article's main discriminating thesis is regional mobilization rather than an absolute national labor shortage: electrician seats, travel logistics, apprenticeship rules and modular construction determine schedule and cost.",
+      "The article estimates about 22.4 thousand on-site craft hours per IT MW, roughly 510 thousand craft workers at the December 2028 peak, and a 160% late-2028 electrician wage premium if pay is the only lever. These are attributed scenario outputs, not issuer guidance.",
+      "Email was not independently available in this runtime; the new official public article was sufficient for the bounded source cycle.",
+      "No score, rank, valuation or allocation change was justified; the item was preserved as a specialist-model lead with explicit tests."
     ],
-    "exponentialView": {
-      "logicalWeek": "2026-12-06",
-      "checkedAt": "2026-12-06T14:33:29Z",
-      "status": "complete-no-new-qualifying-evidence",
-      "reviewedItemUrls": [
-        "https://intelligence.exponentialview.co/"
-      ],
-      "gaps": [
-        "No new accessible post-cutoff company-specific AI-infrastructure demand, economics or energy thesis was available on the bounded official surfaces; no paywalled substance was inferred from previews."
-      ]
-    },
-    "d3": {
-      "bottlenecks": {
-        "blobSha": "7860aa262e43aadbcaae188dba96a9f171596203",
-        "status": "unchanged"
+    "sources": [
+      {
+        "sourceId": "semianalysis",
+        "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+        "result": "new-qualifying-specialist-model-lead"
       },
-      "claims": {
-        "blobSha": "03c0fe749ad1c31b55d465a4051fbecc8d1faaf6",
-        "status": "unchanged"
-      },
-      "selected": [],
-      "imported": [],
-      "reason": "The completed December 5 Project cycle added no new Bottleneck or Claim source version."
-    },
-    "d4": {
-      "peerRecords": [
-        {
-          "sourceReportPath": "grok/runs/20261206T114500Z.md",
-          "sourceReportBlobSha": "1d93a27945bd3137060ed8f398fdd2e607564e58",
-          "disposition": "intel-emib-verified-as-semianalysis-and-atlas-mechanism; future-leaders-ineligible-above-ceiling; report-timing-inconsistent"
-        }
-      ],
-      "importedEvidenceIds": [
-        "20261206-intel-emib-external-packaging"
-      ]
-    }
+      {
+        "sourceId": "semianalysis",
+        "url": "https://semianalysis.com/weekly/episodes/",
+        "result": "no-new-episode-after-046"
+      }
+    ]
   },
-  "updatedAt": "2026-12-06T14:33:29Z"
+  "updatedAt": "2026-12-12T14:47:43Z"
 }
