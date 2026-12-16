@@ -120,6 +120,13 @@
       "url": "https://ir.aboutamazon.com/",
       "kind": "issuer-primary-source",
       "priority": "targeted-primary-source"
+    },
+    {
+      "id": "stm",
+      "label": "STMicroelectronics Newsroom",
+      "url": "https://newsroom.st.com/",
+      "kind": "issuer-primary-source",
+      "priority": "targeted-primary-source"
     }
   ],
   "observations": [
@@ -2508,6 +2515,41 @@
       "freshness": "recovered-in-2026-12-13-sunday-reconciliation",
       "itemId": "semianalysis-vlsi2026-20261210",
       "primarySourceUrl": "https://newsletter.semianalysis.com/p/vlsi2026"
+    },
+    {
+      "id": "expert-20261216-stm-aws-inp-lasers",
+      "channel": "stm",
+      "sourceId": "stm",
+      "sourceLane": "expert",
+      "title": "AWS signs a second multi-year, multi-billion engagement with ST for InP CW lasers",
+      "sourceTitle": "STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "speaker": "STMicroelectronics",
+      "role": "issuer primary source",
+      "publishedDate": "2026-12-16",
+      "observedAt": "2026-12-16T14:40:46Z",
+      "contentAccess": "article",
+      "independenceGroup": "stm-aws-inp-lasers-20261216",
+      "summary": "ST says AWS signed a second multi-year, multi-billion-dollar commercial engagement covering InP continuous-wave laser products for cloud optical interconnect, with purchase-linked warrants for up to 13.6 million ST shares. The named hyperscaler commitment validates demand but does not disclose unit volumes, shipment timing, yield, revenue recognition or margin.",
+      "claim": "ST says it will develop and supply InP CW lasers at scale for AWS AI-datacenter optical interconnect. AWS warrants vest substantially with product purchases and are exercisable over seven years at an initial $40.7966 price.",
+      "interpretation": "Our inference: the agreement is meaningful evidence that hyperscalers are securing upstream laser supply as optical connectivity scales. It makes ST a credible integrated optical-engine supplier, but the commercial value cannot yet be translated into durable earnings or return advantages.",
+      "beneficiaryTickers": [
+        "STM"
+      ],
+      "countercase": "The source is an issuer announcement. Multi-billion describes the engagement but not recognized revenue; warrant vesting depends on purchases, and product qualification, ramp timing, yield, customer concentration, capital intensity and margins remain undisclosed.",
+      "nextTest": "Require first commercial shipments, disclosed InP manufacturing yield and capacity, attributable revenue or backlog conversion, and gross-margin or return evidence by the end of Q2 2027.",
+      "evidenceType": "issuer-commercial-agreement",
+      "status": "evidence",
+      "location": "Official STMicroelectronics newsroom releases, corroborated by the bounded Muse memo.",
+      "incentives": "ST is promoting its optical platform and capital investment; AWS receives purchase-linked equity warrants. Both parties have incentives to frame the engagement strategically.",
+      "verification": "ChatGPT read the December 16 ST AWS agreement and ST Lumiere releases; a separate Muse investigation reviewed issuer releases and Reuters counterevidence.",
+      "freshness": "new-in-2026-12-16-morning-cycle",
+      "itemId": "stm-aws-inp-lasers-20261216",
+      "primarySourceUrl": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "relatedSourceUrls": [
+        "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+        "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html"
+      ]
     }
   ],
   "evidence": [
@@ -5385,6 +5427,32 @@
       ],
       "sourceObservationId": "expert-20261213-semianalysis-vlsi2026",
       "corroborationNote": "The cited foundry, equipment and research-institute results share the underlying VLSI conference papers; SemiAnalysis's synthesis is not independent replication of those measurements."
+    },
+    {
+      "id": "20261216-stm-aws-inp-lasers",
+      "title": "AWS commits to multi-year InP laser supply from ST for AI data-center optical interconnect",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html",
+      "kind": "issuer-commercial-agreement",
+      "independenceGroup": "stm-aws-inp-lasers-20261216",
+      "publishedDate": "2026-12-16",
+      "observedAt": "2026-12-16T14:40:46Z",
+      "contentAccess": "article",
+      "status": "evidence",
+      "summary": "ST says AWS signed a second multi-year, multi-billion-dollar commercial engagement covering InP continuous-wave laser products for cloud optical interconnect, with purchase-linked warrants for up to 13.6 million ST shares. The named hyperscaler commitment validates demand but does not disclose unit volumes, shipment timing, yield, revenue recognition or margin.",
+      "claim": "ST says it will develop and supply InP CW lasers at scale for AWS AI-datacenter optical interconnect. AWS warrants vest substantially with product purchases and are exercisable over seven years at an initial $40.7966 price.",
+      "interpretation": "Our inference: the agreement is meaningful evidence that hyperscalers are securing upstream laser supply as optical connectivity scales. It makes ST a credible integrated optical-engine supplier, but the commercial value cannot yet be translated into durable earnings or return advantages.",
+      "verification": "ChatGPT read the December 16 ST AWS agreement and ST Lumiere releases; a separate Muse investigation reviewed issuer releases and Reuters counterevidence.",
+      "countercase": "The source is an issuer announcement. Multi-billion describes the engagement but not recognized revenue; warrant vesting depends on purchases, and product qualification, ramp timing, yield, customer concentration, capital intensity and margins remain undisclosed.",
+      "nextTest": "Require first commercial shipments, disclosed InP manufacturing yield and capacity, attributable revenue or backlog conversion, and gross-margin or return evidence by the end of Q2 2027.",
+      "beneficiaryTickers": [
+        "STM"
+      ],
+      "sourceObservationId": "expert-20261216-stm-aws-inp-lasers",
+      "corroborationNote": "The ST Lumiere release and Reuters coverage describe the same issuer event and are not independent proof of manufacturing or economic outcomes.",
+      "relatedSourceUrls": [
+        "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+        "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-expand-silicon-photonics-design-and-development-capabilities-with-the-acquisition-of-picadvanced-2026-c3429.html"
+      ]
     }
   ],
   "rankings": [
@@ -10712,6 +10780,30 @@
       ],
       "screeningStatus": "unrated",
       "screeningReason": "Amazon now confirms an intent to offer Trainium outside AWS in late 2027, expanding the possible addressable market. Named external customers, system terms, shipments, supply, margins and returns remain unproven, so no conviction rank or allocation conclusion is assigned."
+    },
+    {
+      "ticker": "STM",
+      "name": "STMicroelectronics",
+      "stage": "unrated",
+      "firstObservedAt": "2026-12-16T14:40:46Z",
+      "priority": "high",
+      "nextQuestion": "Can ST convert the AWS InP-laser commitment and Lumiere integration into qualified shipments, durable yield, attributable revenue, margins and returns without excessive capital intensity or customer concentration?",
+      "sourceRefs": [
+        {
+          "id": "expert-20261216-stm-aws-inp-lasers",
+          "sourceId": "stm",
+          "evidenceId": "20261216-stm-aws-inp-lasers",
+          "kind": "issuer-evidence",
+          "publishedDate": "2026-12-16",
+          "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html"
+        }
+      ],
+      "aliases": [
+        "STMicroelectronics N.V.",
+        "ST"
+      ],
+      "screeningStatus": "unrated",
+      "screeningReason": "A named hyperscaler's multi-year, multi-billion engagement is commercially material evidence, but timing, units, qualification, yield, revenue recognition, margins and returns are undisclosed. No conviction rank, score, valuation or allocation conclusion is assigned."
     }
   ],
   "rankingMethodology": {
@@ -67738,8 +67830,8 @@
     }
   ],
   "coverage": {
-    "asOf": "2026-12-13T14:39:53.575Z",
-    "kind": "daily-source-and-weekly-reconciliation",
+    "asOf": "2026-12-16T14:40:46Z",
+    "kind": "daily-source-scan",
     "completedChannels": [
       "semianalysis",
       "information-bottleneck",
@@ -67748,16 +67840,16 @@
       "gpu-mode",
       "dwarkesh",
       "a16z",
-      "exponential-view"
+      "stm"
     ],
     "partialChannels": [],
     "unavailableChannels": [],
     "limitations": [
-      "The December 10 VLSI roundup was recovered during the Sunday 30-day reconciliation and preserved as specialist synthesis; the underlying conference papers were not exhaustively re-read.",
-      "No new post-cutoff engineering or a16z item changed canonical public evidence. The OCP power workshop page remained an agenda with inconsistent date metadata and no published technical output.",
-      "Exponential View's accessible orbital-datacenter analysis was reviewed as the bounded Sunday supplement; it did not change a scored-company thesis.",
-      "The full-universe Sunday review completed with all 18 scores, ranks, core-eligibility judgments and valuation assumptions unchanged; prior valuation verification dates were preserved."
+      "No new post-cutoff SemiAnalysis or builder-engineering artifact changed canonical evidence; prior verified evidence was reused.",
+      "No new post-cutoff official a16z thesis was verified. A third-party listing without the original official item was not promoted.",
+      "ST's issuer releases verify the AWS engagement and integrated optical-platform plan, but shipment timing, unit volumes, manufacturing yield, attributable revenue, margins and returns remain undisclosed.",
+      "The completed December 15 Project cycle left canonical Bottlenecks and Claims unchanged. The next weekly investment review remains due December 20."
     ]
   },
-  "updatedAt": "2026-12-13T14:45:18Z"
+  "updatedAt": "2026-12-16T14:56:55Z"
 }
