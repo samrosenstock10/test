@@ -127,6 +127,20 @@
       "url": "https://newsroom.st.com/",
       "kind": "issuer-primary-source",
       "priority": "targeted-primary-source"
+    },
+    {
+      "id": "micron",
+      "label": "Micron Technology Investor Relations",
+      "url": "https://investors.micron.com/",
+      "kind": "issuer-primary-source",
+      "priority": "targeted-primary-source"
+    },
+    {
+      "id": "wolfspeed",
+      "label": "Wolfspeed Investor Relations",
+      "url": "https://investor.wolfspeed.com/",
+      "kind": "issuer-primary-source",
+      "priority": "targeted-primary-source"
     }
   ],
   "observations": [
@@ -2617,6 +2631,71 @@
       "freshness": "new-after-2026-12-16-cutoff",
       "itemId": "a16z-big-ideas-physical-design-20261216",
       "primarySourceUrl": "https://a16z.com/newsletter/big-ideas-2027-part-1/"
+    },
+    {
+      "id": "expert-20261218-semianalysis-gb300-glm53",
+      "channel": "semianalysis",
+      "sourceId": "semianalysis",
+      "sourceLane": "semianalysis",
+      "title": "GB300 software optimization lifts GLM-5.3 Flash interactivity without reducing per-GPU throughput",
+      "sourceTitle": "GLM-5.3 Flash FP4 on GB300 NVL72 Dynamo SGLang: up to 1.26x faster per user",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-18-glm-53-flash-gb300-dynamo-sglang-megakernel",
+      "speaker": "SemiAnalysis InferenceX",
+      "role": "open accelerator benchmark operator",
+      "publishedDate": "2026-12-18",
+      "observedAt": "2026-12-18T14:31:20Z",
+      "contentAccess": "article",
+      "independenceGroup": "semianalysis-inferencex-gb300-glm53-optimization-20261218",
+      "summary": "InferenceX reports that NVIDIA megakernel and SM103 kernel changes made GB300 NVL72 with Dynamo and SGLang serve AgentX GLM-5.3 Flash up to 1.26x faster per user at the same concurrency while total throughput per GPU held or improved, comparing December 3 and December 14 results.",
+      "claim": "The result attributes the gain to software and kernel changes rather than new hardware and links the open AgentX methodology and benchmark code.",
+      "interpretation": "Our inference: software iteration can materially improve the economics and user experience of already-deployed accelerator systems, reinforcing the importance of runtimes and kernels alongside hardware. One benchmark delta does not establish fleet-wide cost savings or durable supplier economics.",
+      "beneficiaryTickers": [
+        "NVDA"
+      ],
+      "counterTickers": [],
+      "countercase": "The comparison covers one model, one system family and two benchmark dates. It does not disclose production reliability, negotiated cloud pricing, utilization, customer migration or a full TCO result.",
+      "nextTest": "Reproduce the gain across additional models, context lengths and concurrency regimes, inspect the linked run artifacts, and require production utilization and cost evidence.",
+      "evidenceType": "open-benchmark-result",
+      "status": "evidence",
+      "location": "Official InferenceX result page and linked open methodology.",
+      "incentives": "SemiAnalysis operates and commercializes infrastructure benchmarking; NVIDIA and its software ecosystem benefit from stronger GB300 results.",
+      "verification": "ChatGPT read the official December 18 InferenceX result page. The stated 1.26x interactivity gain, same-concurrency comparison and throughput caveat are directly visible; the underlying runs were not independently re-executed.",
+      "freshness": "new-after-2026-12-17-cutoff",
+      "itemId": "semianalysis-gb300-glm53-optimization-20261218",
+      "primarySourceUrl": "https://inferencex.semianalysis.com/news/2026-12-18-glm-53-flash-gb300-dynamo-sglang-megakernel"
+    },
+    {
+      "id": "expert-20261218-micron-wolfspeed-marcy",
+      "channel": "micron",
+      "sourceId": "micron",
+      "sourceLane": "expert",
+      "title": "Micron commits to a U.S. HBM packaging bridge and long-duration Marcy buildout with Wolfspeed",
+      "sourceTitle": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "speaker": "Micron Technology and Wolfspeed",
+      "role": "public-company issuers",
+      "publishedDate": "2026-12-17",
+      "observedAt": "2026-12-18T14:31:20Z",
+      "contentAccess": "article",
+      "independenceGroup": "micron-wolfspeed-marcy-agreements-20261217",
+      "summary": "Micron announced a planned $25 billion Marcy advanced-packaging site for HBM production beginning in 2031, plus a definitive lease for Wolfspeed cleanroom space to start packaging R&D and a low-volume pilot line in 2028. The related $600 million Wolfspeed collaboration includes a $200 million equity investment and SiC/GaN development.",
+      "claim": "The issuer releases and Wolfspeed Form 8-K establish the agreements and planned milestones; they do not establish completed closing, pilot output, high-volume production, yield or returns.",
+      "interpretation": "Our inference: HBM advanced packaging is becoming a strategic, capital-intensive manufacturing layer, and existing cleanroom capacity can bridge a multi-year greenfield timeline. Wolfspeed gains financing and asset utilization, while Micron gains earlier U.S. packaging capability, but value capture depends on execution and future HBM economics.",
+      "beneficiaryTickers": [
+        "MU",
+        "WOLF"
+      ],
+      "counterTickers": [],
+      "countercase": "Most operating milestones remain years away, the $25 billion plan is forward-looking, the collaboration is not independent demand corroboration, and the Wolfspeed financing benefit does not prove durable packaging economics.",
+      "nextTest": "Confirm the December 18 transaction close, then require 2028 pilot-line commissioning, customer qualification, packaging yield and cost data, and evidence that 2031 capacity earns attractive returns through the memory cycle.",
+      "evidenceType": "issuer-definitive-agreement-and-capacity-plan",
+      "status": "evidence",
+      "location": "Micron and Wolfspeed issuer releases plus Wolfspeed Form 8-K.",
+      "incentives": "Both issuers benefit from presenting the transaction as strategic; Micron is the investor and future tenant, while Wolfspeed receives financing, lease value and lower interest burden.",
+      "verification": "ChatGPT read Micron's December 17 release, Wolfspeed's matching release and the Wolfspeed Form 8-K. The $25 billion plan, 2028 pilot bridge, 2031 production target, $600 million aggregate collaboration and $200 million equity component are directly supported; closing remained subject to conditions at the cutoff.",
+      "freshness": "new-after-2026-12-17-cutoff",
+      "itemId": "micron-wolfspeed-marcy-20261217",
+      "primarySourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
     }
   ],
   "evidence": [
@@ -5565,6 +5644,51 @@
       ],
       "sourceObservationId": "expert-20261217-a16z-physical-design",
       "corroborationNote": "Voltai's same-day company material is a distinct commercial example but does not independently validate a16z's broad category forecast or public-company value capture."
+    },
+    {
+      "id": "20261218-semianalysis-gb300-glm53",
+      "title": "InferenceX reports a GB300 GLM-5.3 Flash software optimization",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-18-glm-53-flash-gb300-dynamo-sglang-megakernel",
+      "kind": "open-benchmark-result",
+      "independenceGroup": "semianalysis-inferencex-gb300-glm53-optimization-20261218",
+      "publishedDate": "2026-12-18",
+      "observedAt": "2026-12-18T14:31:20Z",
+      "contentAccess": "article",
+      "status": "evidence",
+      "summary": "InferenceX reports that NVIDIA megakernel and SM103 kernel changes made GB300 NVL72 with Dynamo and SGLang serve AgentX GLM-5.3 Flash up to 1.26x faster per user at the same concurrency while total throughput per GPU held or improved, comparing December 3 and December 14 results.",
+      "claim": "The result attributes the gain to software and kernel changes rather than new hardware and links the open AgentX methodology and benchmark code.",
+      "interpretation": "Our inference: software iteration can materially improve the economics and user experience of already-deployed accelerator systems, reinforcing the importance of runtimes and kernels alongside hardware. One benchmark delta does not establish fleet-wide cost savings or durable supplier economics.",
+      "verification": "ChatGPT read the official December 18 InferenceX result page. The stated 1.26x interactivity gain, same-concurrency comparison and throughput caveat are directly visible; the underlying runs were not independently re-executed.",
+      "countercase": "The comparison covers one model, one system family and two benchmark dates. It does not disclose production reliability, negotiated cloud pricing, utilization, customer migration or a full TCO result.",
+      "nextTest": "Reproduce the gain across additional models, context lengths and concurrency regimes, inspect the linked run artifacts, and require production utilization and cost evidence.",
+      "beneficiaryTickers": [
+        "NVDA"
+      ],
+      "sourceObservationId": "expert-20261218-semianalysis-gb300-glm53",
+      "corroborationNote": "The result, methodology and benchmark code are from the same InferenceX system; auditability does not make them independent corroboration."
+    },
+    {
+      "id": "20261218-micron-wolfspeed-marcy",
+      "title": "Micron and Wolfspeed sign Marcy packaging, financing and development agreements",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "kind": "issuer-definitive-agreement-and-capacity-plan",
+      "independenceGroup": "micron-wolfspeed-marcy-agreements-20261217",
+      "publishedDate": "2026-12-17",
+      "observedAt": "2026-12-18T14:31:20Z",
+      "contentAccess": "article",
+      "status": "evidence",
+      "summary": "Micron announced a planned $25 billion Marcy advanced-packaging site for HBM production beginning in 2031, plus a definitive lease for Wolfspeed cleanroom space to start packaging R&D and a low-volume pilot line in 2028. The related $600 million Wolfspeed collaboration includes a $200 million equity investment and SiC/GaN development.",
+      "claim": "The issuer releases and Wolfspeed Form 8-K establish the agreements and planned milestones; they do not establish completed closing, pilot output, high-volume production, yield or returns.",
+      "interpretation": "Our inference: HBM advanced packaging is becoming a strategic, capital-intensive manufacturing layer, and existing cleanroom capacity can bridge a multi-year greenfield timeline. Wolfspeed gains financing and asset utilization, while Micron gains earlier U.S. packaging capability, but value capture depends on execution and future HBM economics.",
+      "verification": "ChatGPT read Micron's December 17 release, Wolfspeed's matching release and the Wolfspeed Form 8-K. The $25 billion plan, 2028 pilot bridge, 2031 production target, $600 million aggregate collaboration and $200 million equity component are directly supported; closing remained subject to conditions at the cutoff.",
+      "countercase": "Most operating milestones remain years away, the $25 billion plan is forward-looking, the collaboration is not independent demand corroboration, and the Wolfspeed financing benefit does not prove durable packaging economics.",
+      "nextTest": "Confirm the December 18 transaction close, then require 2028 pilot-line commissioning, customer qualification, packaging yield and cost data, and evidence that 2031 capacity earns attractive returns through the memory cycle.",
+      "beneficiaryTickers": [
+        "MU",
+        "WOLF"
+      ],
+      "sourceObservationId": "expert-20261218-micron-wolfspeed-marcy",
+      "corroborationNote": "Micron's release, Wolfspeed's release and the Wolfspeed Form 8-K document the same agreements and are not counted as independent demand corroboration."
     }
   ],
   "rankings": [
@@ -67962,5 +68086,5 @@
       "The completed December 16 Project cycle left canonical Bottlenecks and Claims unchanged. The next weekly investment review remains due December 20."
     ]
   },
-  "updatedAt": "2026-12-17T14:31:26Z"
+  "updatedAt": "2026-12-18T14:41:00Z"
 }
