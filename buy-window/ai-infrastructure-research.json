@@ -2763,6 +2763,39 @@
       "freshness": "new-after-2026-12-19-cutoff",
       "itemId": "nvidia-gear-supersonic-20261218",
       "primarySourceUrl": "https://nvlabs.github.io/SuperSONIC/"
+    },
+    {
+      "id": "expert-20261222-semianalysis-gpt-ada-kernels",
+      "channel": "semianalysis",
+      "sourceId": "semianalysis",
+      "sourceLane": "semianalysis",
+      "title": "GPT-Ada-written kernels materially reorder accelerator performance-per-TCO in InferenceX preview runs",
+      "sourceTitle": "Kimi K3.1 Pro OpenAI GPT-Ada accelerator previews and TokenSpeed optimization",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-mi355x-gpt-ada",
+      "speaker": "SemiAnalysis InferenceX",
+      "role": "open accelerator benchmark operator",
+      "publishedDate": "2026-12-21",
+      "observedAt": "2026-12-22T14:39:19Z",
+      "contentAccess": "article",
+      "independenceGroup": "semianalysis-inferencex-gpt-ada-kernel-previews-20261221",
+      "summary": "InferenceX preview runs attribute large performance-per-TCO changes to GPT-Ada-written kernels: MI355X reached 2.09x the best public GB300 NVL72 result at 571 tok/s/user, while a separate GPT-Ada GB300 run reached 2.10x the best public Vera Rubin result at 500 tok/s/user. A TokenSpeed update also raised measured GB300 peak throughput from 61,029 to 71,992 tok/s/GPU.",
+      "claim": "The source reports that software and generated kernels can materially change relative accelerator economics at specific model, speed and configuration points without a hardware generation change.",
+      "interpretation": "Our inference: kernel and runtime quality can reorder apparent hardware leadership and may compress inference cost, so hardware comparisons need quality-matched software. Preview benchmark deltas do not establish fleet-wide savings, durable vendor advantage or realized margins.",
+      "beneficiaryTickers": [
+        "AMD",
+        "NVDA"
+      ],
+      "counterTickers": [],
+      "countercase": "The comparisons are preview results across different hardware, speeds and public implementations; they are not a controlled same-stack production trial. The fetched pages displayed an 'Unofficial Deployment' banner despite linking official results, so provenance and parity with SemiAnalysis's authoritative deployment remain a material limitation.",
+      "nextTest": "Require authoritative run artifacts and methodology parity, reproduce across models and concurrency regimes, and confirm production utilization, reliability and negotiated cost outcomes.",
+      "evidenceType": "open-benchmark-preview",
+      "status": "evidence",
+      "location": "InferenceX result pages and linked open methodology.",
+      "incentives": "SemiAnalysis commercializes infrastructure benchmarking; accelerator vendors and software teams benefit from stronger results.",
+      "verification": "ChatGPT read the December 21 result pages and verified the stated ratios, speeds and TokenSpeed delta. The underlying runs were not independently re-executed, and the deployment banner prevents treating the pages as independently authenticated official parity.",
+      "freshness": "new-after-2026-12-21T14:37:02Z-cutoff",
+      "itemId": "semianalysis-inferencex-gpt-ada-kernels-20261221",
+      "primarySourceUrl": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-mi355x-gpt-ada"
     }
   ],
   "evidence": [
@@ -5801,6 +5834,29 @@
       ],
       "sourceObservationId": "expert-20261220-nvidia-supersonic",
       "corroborationNote": "The project page, technical report and demos share one NVIDIA GEAR origin and are not independent validation."
+    },
+    {
+      "id": "20261222-semianalysis-gpt-ada-kernels",
+      "title": "InferenceX preview results show GPT-Ada-written kernels changing accelerator performance-per-TCO",
+      "url": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-mi355x-gpt-ada",
+      "kind": "open-benchmark-preview",
+      "independenceGroup": "semianalysis-inferencex-gpt-ada-kernel-previews-20261221",
+      "publishedDate": "2026-12-21",
+      "observedAt": "2026-12-22T14:39:19Z",
+      "contentAccess": "article",
+      "status": "evidence",
+      "summary": "InferenceX preview runs attribute large performance-per-TCO changes to GPT-Ada-written kernels: MI355X reached 2.09x the best public GB300 NVL72 result at 571 tok/s/user, while a separate GPT-Ada GB300 run reached 2.10x the best public Vera Rubin result at 500 tok/s/user. A TokenSpeed update also raised measured GB300 peak throughput from 61,029 to 71,992 tok/s/GPU.",
+      "claim": "The source reports that software and generated kernels can materially change relative accelerator economics at specific model, speed and configuration points without a hardware generation change.",
+      "interpretation": "Our inference: kernel and runtime quality can reorder apparent hardware leadership and may compress inference cost, so hardware comparisons need quality-matched software. Preview benchmark deltas do not establish fleet-wide savings, durable vendor advantage or realized margins.",
+      "verification": "ChatGPT read the December 21 result pages and verified the stated ratios, speeds and TokenSpeed delta. The underlying runs were not independently re-executed, and the deployment banner prevents treating the pages as independently authenticated official parity.",
+      "countercase": "The comparisons are preview results across different hardware, speeds and public implementations; they are not a controlled same-stack production trial. The fetched pages displayed an 'Unofficial Deployment' banner despite linking official results, so provenance and parity with SemiAnalysis's authoritative deployment remain a material limitation.",
+      "nextTest": "Require authoritative run artifacts and methodology parity, reproduce across models and concurrency regimes, and confirm production utilization, reliability and negotiated cost outcomes.",
+      "beneficiaryTickers": [
+        "AMD",
+        "NVDA"
+      ],
+      "sourceObservationId": "expert-20261222-semianalysis-gpt-ada-kernels",
+      "corroborationNote": "All quoted ratios and throughput figures originate from the same InferenceX benchmark system; multiple result pages are not independent corroboration."
     }
   ],
   "rankings": [
@@ -72401,27 +72457,32 @@
     }
   ],
   "coverage": {
-    "asOf": "2026-12-20T14:31:23Z",
-    "kind": "scheduled-sunday-reconciliation-and-weekly-review",
+    "asOf": "2026-12-22T14:39:19Z",
+    "kind": "semianalysis-scan",
+    "logicalDate": "2026-12-22",
+    "incrementalAfter": "2026-12-21T14:37:02Z",
+    "reconciliationWindowDays": 7,
     "completedChannels": [
-      "semianalysis",
-      "information-bottleneck",
-      "latent-space",
-      "ocp",
-      "gpu-mode",
-      "dwarkesh",
-      "nvidia",
-      "a16z",
-      "exponential-view"
+      "semianalysis"
     ],
     "partialChannels": [],
     "unavailableChannels": [],
     "limitations": [
-      "SemiAnalysis’s 34 GW pipeline is proprietary model output and most committed capacity is undelivered.",
-      "SuperSONIC is an NVIDIA lab benchmark on modified hardware with no released code, independent reproduction or production economics.",
-      "Email was not independently available; no empty-inbox claim was made.",
-      "No decision-relevant valuation refresh was required; prior valuation dates remain actual last-verified dates."
+      "The benchmark pages displayed an Unofficial Deployment banner while linking official results; figures are retained as source-attributed preview evidence, not independently authenticated production parity.",
+      "Email was not independently available; unchanged verified evidence was reused without claiming an empty inbox."
+    ],
+    "sources": [
+      {
+        "sourceId": "semianalysis",
+        "url": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-mi355x-gpt-ada",
+        "result": "new-qualifying-kernel-benchmark-preview"
+      },
+      {
+        "sourceId": "semianalysis",
+        "url": "https://inferencex.semianalysis.com/news/2026-12-21-kimi-k31-pro-gb300-tokenspeed",
+        "result": "new-qualifying-software-optimization"
+      }
     ]
   },
-  "updatedAt": "2026-12-20T14:31:23Z"
+  "updatedAt": "2026-12-22T14:39:19Z"
 }
